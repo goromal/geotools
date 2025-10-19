@@ -1,3 +1,3 @@
 # geotools
 
-Boilerplate for creating a C++ library and executable built with CMake.
+(In progress) C++ library with tools for geography calculations.
